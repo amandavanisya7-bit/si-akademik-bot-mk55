@@ -1,0 +1,5 @@
+numpy>=1.24.0
+streamlit>=1.36.0
+python-dotenv>=1.0.0
+# Opsional untuk mode LLM live (isi GEMINI_API_KEY di .env):
+google-genai>=1.0.0
